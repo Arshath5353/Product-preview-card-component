@@ -1,0 +1,135 @@
+html {
+  background-color: antiquewhite;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  color: hsl(228, 12%, 48%);
+}
+.parent {
+  display: flex;
+  max-width: 650px;
+  height: 450px;
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: white;
+}
+.child1 {
+  flex: 1;
+}
+.child1 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.child2 {
+  margin: 0;
+  padding: 30px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 270px;
+
+  flex: 1;
+}
+
+.attribution {
+  position: fixed;
+  bottom: 0;
+}
+
+.nig {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.small {
+  text-decoration: line-through;
+  color: hsl(228, 12%, 48%);
+}
+
+.btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  background-color: hsl(158, 36%, 37%);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 7px;
+  cursor: pointer;
+  padding: 10px;
+}
+#perfume {
+  justify-content: flex-start;
+}
+
+.child2 p {
+  padding: 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.child2 h1 {
+  font-family: "Fraunces", serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 1.1;
+  color: hsl(212, 21%, 14%);
+}
+
+#perfume {
+  letter-spacing: 5px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+.child2 p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: hsl(228, 12%, 48%);
+}
+.big {
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: hsl(158, 36%, 37%);
+}
+
+.small {
+  text-decoration: line-through;
+  font-size: 14px;
+  color: hsl(228, 12%, 48%);
+}
+
+@media (max-width: 600px) {
+  .parent {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+  .child1 {
+    height: 250px;
+  }
+  .child1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .btn {
+    width: 100%;
+  }
+}
